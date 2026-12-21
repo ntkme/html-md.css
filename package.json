@@ -28,6 +28,6 @@
     "build": "sass --style compressed -- scss:dist"
   },
   "devDependencies": {
-    "sass": "^1.97.2"
+    "sass": "^2.1.0"
   }
 }
